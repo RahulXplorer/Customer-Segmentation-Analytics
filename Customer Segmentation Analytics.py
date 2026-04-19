@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.cluster import KMeans
 
-df = pd.read_csv(r"C:\Users\pr597\Documents\Visual Studio\Mall_Customer.csv")
+df = pd.read_csv("Mall_Customer.csv")
 df.columns = ["CustomerID", "Gender", "Age", "Income", "Spending"]
 
 X = df[["Income", "Spending"]]
@@ -121,4 +121,4 @@ plt.tight_layout()
 plt.savefig("cluster_summary.png", bbox_inches='tight')
 plt.show()
 
-df.to_csv(r"C:\Users\pr597\Desktop\final_segmented_customers.csv", index=False)
+df.to_csv("final_segmented_customers.csv", index=False)
